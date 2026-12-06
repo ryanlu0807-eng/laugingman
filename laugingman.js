@@ -12,7 +12,7 @@ firstSquare.addEventListener("click", ()=>{
 });
 firstSquare.addEventListener("mouseover",()=>{
     firstSquare.style.backgroundColor=getColor();
-})
+});
 
 
 
@@ -31,7 +31,7 @@ for(let i=0;i<SQUARE_COUNT;i++){
     });
    
     square.addEventListener("mouseout",()=>{
-        square.src="laughing_man.jpg"
+        square.src="laughing_man.jpg";
     });
 
     box.appendChild(square);
