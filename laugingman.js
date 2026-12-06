@@ -12,6 +12,8 @@ firstSquare.addEventListener("click", ()=>{
 });
 
 
+
+
 let box = document.querySelector("#box");
 for(let i=0;i<SQUARE_COUNT;i++){
     let square = document.createElement("img");
@@ -20,6 +22,13 @@ for(let i=0;i<SQUARE_COUNT;i++){
     square.className="square";
     square.style.left = "225px";
     square.style.top = "175px";
+    square.addEventListener("mouseover",()=>{
+        square.src="Orochimaru.jpg";
+    });
+    square.addEventListener("mouseout",()=>{
+        square.src="laughing_man.jpg"
+    });
+
     box.appendChild(square);
 }
 
