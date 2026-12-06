@@ -10,6 +10,9 @@ firstSquare.style.top = "175px";
 firstSquare.addEventListener("click", ()=>{
     alert("OMG YOU CLICKED ME");
 });
+firstSquare.addEventListener("mouseover",()=>{
+    firstSquare.style.backgroundColor=getColor();
+})
 
 
 
@@ -22,9 +25,11 @@ for(let i=0;i<SQUARE_COUNT;i++){
     square.className="square";
     square.style.left = "225px";
     square.style.top = "175px";
+    
     square.addEventListener("mouseover",()=>{
         square.src="Orochimaru.jpg";
     });
+   
     square.addEventListener("mouseout",()=>{
         square.src="laughing_man.jpg"
     });
@@ -41,9 +46,13 @@ Array.from(box.children).forEach(
         setInterval (()=>{
             if(x<=0 || x >= 450){
                 dx *=-1;
+                element.style.borderColor=getColor();
+                element.style.backgroundColor=getColor();
             }
             if(y<=0 || y>=350){
                 dy*=-1;
+                element.style.borderColor = getColor();
+                element.style.backgroundColor = getColor();
             }
                 x=x+dx;
                 y=y+dy;
